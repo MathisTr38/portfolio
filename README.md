@@ -1,7 +1,7 @@
 # Portfolio — Mathis TERRIER
 
 Portfolio personnel d'élève ingénieur (Mécanique & Énergétique, INSA Hauts-de-France), hébergé sur GitHub Pages.
-Site statique en **HTML / CSS pur** (aucun framework) avec une seule ligne de JavaScript utile (bouton « retour en haut »).
+Site statique en **HTML / CSS pur** (aucun framework) avec un peu de JavaScript (bouton « retour en haut » et visionneuse d'images).
 
 ## Structure
 
@@ -10,7 +10,7 @@ Site statique en **HTML / CSS pur** (aucun framework) avec une seule ligne de Ja
 | `index.html`, `index_en.html` | Page d'accueil FR / EN (projets, à propos, contact) |
 | `experience-*.html` | Pages de détail de chaque projet ou expérience (FR) |
 | `index.css` | Feuille de style unique (variables de couleur en haut du fichier) |
-| `index.js` | Bouton « retour en haut » |
+| `index.js` | Bouton « retour en haut » + visionneuse d'images (lightbox) |
 | `images/` | Images optimisées (≤ 1600 px, JPEG ≈ 80 %) + `og-image.jpg` pour le partage |
 | `documents/` | PDF techniques (plans d'usinage, rapport du robot) |
 | `fonts/` | HK Grotesk (chargée via `@font-face` dans `index.css`) |
